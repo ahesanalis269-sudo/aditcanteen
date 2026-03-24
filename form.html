@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Registration Form</title>
+<link rel="stylesheet" href="style2.css">
+</head>
+
+<body>
+
+<div class="form-container">
+
+<h2>Registration Form</h2>
+
+<form onsubmit="goToCart(event)">
+
+<label>Full Name</label>
+<input type="text" placeholder="Enter your name" required>
+
+<label>Mobile Number</label>
+<input type="number" placeholder="Enter your contact number" required>
+
+
+<label>Location</label>
+<textarea placeholder="Room no., College/Hostel" required></textarea>
+
+<button type="submit">Submit</button>
+</div>
+
+</form>
+
+
+<script>
+function goToCart(event){
+event.preventDefault(); 
+window.location.href="mycart.html";
+}
+</script>
+
+</body>
+</html>
